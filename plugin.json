@@ -1,45 +1,70 @@
 {
-    "apiVersion": 1,
-    "author": "Palash",
-    "entry": {
-        "file": "main.py",
-        "type": "python"
-    },
-    "game": {
-        "description": "Pick the right meaning for a saved word in its sentence.",
-        "kind": "recall",
-        "tab": "Context Recall"
-    },
-    "help": "See a saved word in its sentence and pick the right meaning from three choices.",
-    "homepage": "https://github.com/profile-palash/langplayer-plugin-game-context-recall",
-    "hosts": [],
+  "aliases": [],
+  "apiVersion": 1,
+  "authCapability": {
+    "type": "none",
+    "userKey": false
+  },
+  "author": "Palash",
+  "capabilities": [
+    "word-game",
+    "practice-game",
+    "offline"
+  ],
+  "category": "Games",
+  "entry": {
+    "file": "main.py",
+    "type": "python"
+  },
+  "game": {
+    "description": "Pick the right meaning for a saved word in its sentence.",
     "id": "org.langplayer.game.context-recall",
-    "name": "Context Recall",
-    "permissions": [],
-    "settings": [
+    "kind": "recall",
+    "tab": "Context Recall"
+  },
+  "help": "See a saved word in its sentence and pick the right meaning from three choices.",
+  "homepage": "https://github.com/profile-palash/langplayer-plugin-game-context-recall",
+  "hosts": [],
+  "id": "org.langplayer.game.context-recall",
+  "languages": [
+    "*"
+  ],
+  "manifestVersion": 2,
+  "name": "Context Recall",
+  "permissions": [],
+  "replaces": [],
+  "settings": [
+    {
+      "default": "4",
+      "help": "How many words in one round.",
+      "key": "cards",
+      "label": "Cards per round",
+      "options": [
         {
-            "default": "4",
-            "help": "How many words in one round.",
-            "key": "cards",
-            "label": "Cards per round",
-            "options": [
-                {
-                    "label": "4",
-                    "value": "4"
-                },
-                {
-                    "label": "6",
-                    "value": "6"
-                },
-                {
-                    "label": "8",
-                    "value": "8"
-                }
-            ],
-            "type": "choice"
+          "label": "4",
+          "value": "4"
+        },
+        {
+          "label": "6",
+          "value": "6"
+        },
+        {
+          "label": "8",
+          "value": "8"
         }
-    ],
-    "type": "word-game",
-    "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-game-context-recall/main/latest.json",
-    "version": "1.0.0"
+      ],
+      "type": "choice",
+      "validation": {
+        "max": 8,
+        "min": 4,
+        "step": 1
+      },
+      "valueType": "number"
+    }
+  ],
+  "settingsSchemaVersion": 2,
+  "setup": true,
+  "type": "word-game",
+  "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-game-context-recall/main/latest.json",
+  "version": "1.0.1"
 }
